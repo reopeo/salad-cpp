@@ -29,6 +29,10 @@ model.eval()
 model.cuda()
 ```
 
+## TensorRT
+
+Fixed-shape ONNX export and C++ TensorRT inference are described in [TensorRT.md](TensorRT.md).
+
 ## Dataset
 
 For training, download [GSV-Cities](https://github.com/amaralibey/gsv-cities) dataset. For evaluation download the desired datasets ([MSLS](https://github.com/FrederikWarburg/mapillary_sls), [NordLand](https://surfdrive.surf.nl/files/index.php/s/sbZRXzYe3l0v67W), [SPED](https://surfdrive.surf.nl/files/index.php/s/sbZRXzYe3l0v67W), or [Pittsburgh](https://data.ciirc.cvut.cz/public/projects/2015netVLAD/Pittsburgh250k/))
